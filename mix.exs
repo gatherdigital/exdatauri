@@ -4,7 +4,7 @@ defmodule ExDataURI.Mixfile do
   def project do
     [
       app: :exdatauri,
-      version: "0.3.0",
+      version: "0.3.1",
       description: "A RFC 2397 URI parser for Elixir",
       elixir: "~> 1.11",
       build_embedded: Mix.env == :prod,

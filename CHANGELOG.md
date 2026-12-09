@@ -1,6 +1,11 @@
 Changelog
 =========
 
+0.3.1
+-----
+
+* Fix the negative-step String.slice warning on Elixir 1.18
+
 0.3.0
 -----
 
